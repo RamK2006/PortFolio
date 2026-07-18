@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Ram Kumar Bissa Portfolio",
+  "version": "1.0.0",
+  "description": "Ram Kumar Bissa's Sci-Fi Magazine Portfolio",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Ram Kumar Bissa Portfolio"
+  },
+  "permissions": []
+}
